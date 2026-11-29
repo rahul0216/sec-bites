@@ -1,3 +1,11 @@
+- title: "phpAfterShell: When a Session Write Becomes Code Execution"
+  description: "Threat research on CVE-2026-126714, including interrupted session writes, exploit prerequisites, affected PHP releases, remediation, and hunting opportunities."
+  category: Vulnerability
+  date: 2026-11-29
+  read_time: 10
+  image: /docs/phpAfterShell-vulnerability/preview.svg
+  url: /docs/phpAfterShell-vulnerability/phpAfterShell-CVE-2026-126714-Threat-Research.html
+
 - title: "ARTEX AI Pentesting Tool Threat Research"
   description: "Technical assessment of ARTEX architecture, observed threat actor use, cloud and identity attack paths, forensic artifacts, and defensive priorities."
   category: AI security
