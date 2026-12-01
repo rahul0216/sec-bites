@@ -1,3 +1,11 @@
+- title: "Hugging Face GGUF Template Poisoning and ollie Malware"
+  description: "Sourced analysis of the Mir2k and timdedid campaigns, execution prerequisites, indicators, and defensive priorities."
+  category: AI security
+  date: 2026-12-01
+  read_time: 15
+  image: /docs/hugging-face-GGUF-template-poisoning/preview.svg
+  url: /docs/hugging-face-GGUF-template-poisoning/Hugging-Face-GGUF-Template-Poisoning-Threat-Research.html
+
 - title: "phpAfterShell: When a Session Write Becomes Code Execution"
   description: "Threat research on CVE-2026-126714, including interrupted session writes, exploit prerequisites, affected PHP releases, remediation, and hunting opportunities."
   category: Vulnerability
