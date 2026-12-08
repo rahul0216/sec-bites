@@ -1,3 +1,11 @@
+- title: "The Coding Agent Leaves a Trail: Local Artifacts as an Attack Surface"
+  description: "How coding-agent transcripts, memory, credentials, hooks, and configuration become targets for theft and manipulation, with documented attacks and defensive guidance."
+  category: AI security
+  date: 2026-12-08
+  read_time: 15
+  image: /docs/coding-agents-threat-reaserach/preview.svg
+  url: /docs/coding-agents-threat-reaserach/Coding-Agent-Artifacts-Attack-Surface-Blog.html
+
 - title: "Hugging Face GGUF Template Poisoning and ollie Malware"
   description: "Sourced analysis of the Mir2k and timdedid campaigns, execution prerequisites, indicators, and defensive priorities."
   category: AI security
