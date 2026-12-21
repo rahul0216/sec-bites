@@ -1,3 +1,11 @@
+- title: "ARTEX and Beyond: When AI Pentesting Tools Become Intrusion Tools"
+  description: "A sourced threat landscape covering ten AI-assisted and autonomous pentesting tools, their main features, documented malicious use, potential misuse, and defensive implications."
+  category: AI security
+  date: 2026-12-21
+  read_time: 14
+  image: /docs/ai-pentesting-tools/preview.svg
+  url: /docs/ai-pentesting-tools/AI-Pentesting-Tools-ARTEX-and-Beyond-Blog.html
+
 - title: "The Coding Agent Leaves a Trail: Local Artifacts as an Attack Surface"
   description: "How coding-agent transcripts, memory, credentials, hooks, and configuration become targets for theft and manipulation, with documented attacks and defensive guidance."
   category: AI security
