@@ -1,3 +1,11 @@
+- title: "NemesIIS: The Patch Is Only the Start of Recovery"
+  description: "What NemesIIS means for IIS and ASP.NET servers, what attackers are doing, and why installing the patch is only part of recovery."
+  category: Vulnerability
+  date: 2026-12-24
+  read_time: 8
+  image: /docs/nemesIIS-vulnerability/preview.svg
+  url: /docs/nemesIIS-vulnerability/NemesIIS-Blog.html
+
 - title: "ARTEX and Beyond: When AI Pentesting Tools Become Intrusion Tools"
   description: "A sourced threat landscape covering ten AI-assisted and autonomous pentesting tools, their main features, documented malicious use, potential misuse, and defensive implications."
   category: AI security
