@@ -1,3 +1,11 @@
+- title: "Oracle24Shell: The Hidden HTTP Attack Surface in Your Database"
+  description: "How a 24-year-old Oracle XML DB parsing flaw became a pre-authentication code-execution risk, and what defenders should do."
+  category: Vulnerability
+  date: 2026-12-27
+  read_time: 8
+  image: /docs/oracle24shell-vulnerability-report/preview.svg
+  url: /docs/oracle24shell-vulnerability-report/Oracle24Shell-vuln-research-report.html
+
 - title: "Demon Cookies Phishing Kit: Evidence-Grounded Threat Research"
   description: "Evidence-grounded research on Demon Cookies phishing, campaign indicators, attack flow, and defensive response."
   category: Phishing
