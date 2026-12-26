@@ -1,3 +1,11 @@
+- title: "Demon Cookies Phishing Kit: Evidence-Grounded Threat Research"
+  description: "Evidence-grounded research on Demon Cookies phishing, campaign indicators, attack flow, and defensive response."
+  category: Phishing
+  date: 2026-12-26
+  read_time: 20
+  image: /docs/demon-cookies-phishingkit-threat-research/preview.svg
+  url: /docs/demon-cookies-phishingkit-threat-research/Demon-Cookies-Phishing-Kit-Threat-Research.html
+
 - title: "NemesIIS: The Patch Is Only the Start of Recovery"
   description: "What NemesIIS means for IIS and ASP.NET servers, what attackers are doing, and why installing the patch is only part of recovery."
   category: Vulnerability
@@ -19,8 +27,8 @@
   category: AI security
   date: 2026-12-08
   read_time: 15
-  image: /docs/coding-agents-threat-reaserach/preview.svg
-  url: /docs/coding-agents-threat-reaserach/Coding-Agent-Artifacts-Attack-Surface-Blog.html
+  image: /docs/coding-agents-threat-reasearch/preview.svg
+  url: /docs/coding-agents-threat-reasearch/Coding-Agent-Artifacts-Attack-Surface-Blog.html
 
 - title: "Hugging Face GGUF Template Poisoning and ollie Malware"
   description: "Sourced analysis of the Mir2k and timdedid campaigns, execution prerequisites, indicators, and defensive priorities."
