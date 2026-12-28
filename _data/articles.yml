@@ -1,3 +1,11 @@
+- title: "Hugging Face LoRA Ingestion Infrastructure Testing Campaign"
+  description: "Threat analysis of malicious model imports, credential collection attempts, SSRF probes, and validation-to-loading file replacement."
+  category: AI security
+  date: 2026-12-29
+  read_time: 8
+  image: /docs/hugging-face-lora-ingestion-campaign/preview.svg
+  url: /docs/hugging-face-lora-ingestion-campaign/Hugging-Face-LoRA-Ingestion-Infrastructure-Threat-Research.html
+
 - title: "Oracle24Shell: The Hidden HTTP Attack Surface in Your Database"
   description: "How a 24-year-old Oracle XML DB parsing flaw became a pre-authentication code-execution risk, and what defenders should do."
   category: Vulnerability
